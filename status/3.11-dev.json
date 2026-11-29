@@ -1,8 +1,8 @@
 {
   "family": "3.11-dev",
-  "release": "3.11.18-dev-20261129.315",
+  "release": "3.11.18-dev-20261129.316",
   "python": "3.11.18",
-  "digest": "sha256:a4d0ba6062d1390e4accf1762851954b58abf4209fd47bbd65a1c70ef2e3a900",
+  "digest": "sha256:938c9c3d312aacc5912be2e9fcaeb42587dd083516b951ae7a39e3dfca7eed8a",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 321803181,
-      "installed": 321804779
+      "compressed": 321721211,
+      "installed": 321722809
     },
     "aarch64": {
-      "compressed": 304097859,
-      "installed": 877310013
+      "compressed": 304049025,
+      "installed": 877299709
     }
   },
   "key_packages": [
