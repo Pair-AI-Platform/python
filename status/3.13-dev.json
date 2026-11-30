@@ -1,8 +1,8 @@
 {
   "family": "3.13-dev",
-  "release": "3.13.18-dev-20261129.308",
+  "release": "3.13.18-dev-20261130.329",
   "python": "3.13.18",
-  "digest": "sha256:61a8771c558ad939a1139ccdfc709d34b4df17fb1f41065138f3e81b1c9ac380",
+  "digest": "sha256:d0b0e0bcdcae6acaeb374112ce40741274e42afe33a305f9a258c1b58254b9c2",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 250634650,
-      "installed": 250636222
+      "compressed": 250673194,
+      "installed": 250674766
     },
     "aarch64": {
-      "compressed": 235068801,
-      "installed": 719421706
+      "compressed": 235157353,
+      "installed": 719422028
     }
   },
   "key_packages": [
@@ -78,10 +78,10 @@
     "openssl-4.0-libcrypto 4.0.3-r8",
     "openssl-4.0-libssl 4.0.3-r8",
     "py3-pip-wheel 26.3-r0",
-    "python-3.13 3.13.18_git20261122-r0",
-    "python-3.13-base 3.13.18_git20261122-r0",
-    "python-3.13-base-dev 3.13.18_git20261122-r0",
-    "python-3.13-dev 3.13.18_git20261122-r0",
+    "python-3.13 3.13.18_git20261130-r0",
+    "python-3.13-base 3.13.18_git20261130-r0",
+    "python-3.13-base-dev 3.13.18_git20261130-r0",
+    "python-3.13-dev 3.13.18_git20261130-r0",
     "sqlite-libs 3.54.1-r1"
   ]
 }
