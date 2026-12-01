@@ -1,0 +1,415 @@
+{
+  "family": "3.13-dev",
+  "flavor": "dev",
+  "image": "ghcr.io/pair-ai-platform/python",
+  "release": "3.13.18-dev-20261201.341",
+  "floating": [
+    "3.13-dev",
+    "3.13.18-dev"
+  ],
+  "digest": "sha256:f0ddd379bc90b84f6200d22377f99e69bbb20e63130c2d96f4ccacc8cf7a5fa2",
+  "python": "3.13.18",
+  "first_release": false,
+  "key_packages": [
+    "binutils 2.47-r4",
+    "ca-certificates-bundle 20261020-r1",
+    "gcc 16.2.0-r5",
+    "git 2.56.1-r3",
+    "glibc-2.44 2.44-r31",
+    "glibc-2.44-dev 2.44-r31",
+    "glibc-2.44-iconv-common 2.44-r31",
+    "libffi 3.8.2-r0",
+    "libffi-dev 3.8.2-r0",
+    "libstdc++ 16.2.0-r5",
+    "libstdc++-dev 16.2.0-r5",
+    "make 4.4.1-r16",
+    "openssl-4.0-dev 4.0.3-r8",
+    "openssl-4.0-libcrypto 4.0.3-r8",
+    "openssl-4.0-libssl 4.0.3-r8",
+    "py3-pip-wheel 26.3-r0",
+    "python-3.13 3.13.18_git20261130-r0",
+    "python-3.13-base 3.13.18_git20261130-r0",
+    "python-3.13-base-dev 3.13.18_git20261130-r0",
+    "python-3.13-dev 3.13.18_git20261130-r0",
+    "sqlite-libs 3.54.1-r1"
+  ],
+  "packages": {
+    "added": [],
+    "removed": [],
+    "updated": [
+      [
+        "openssl-provider-legacy-allowed",
+        "4.1.0-r1",
+        "4.1.1-r0"
+      ]
+    ]
+  },
+  "scans": {
+    "x86_64": {
+      "digest": "sha256:174d19c392572342c8de5facc8390929ff9ea8d134477ec493882546e9fb9dcf",
+      "sbom": {
+        "packages": 80,
+        "spdx_packages": 384
+      },
+      "size": {
+        "compressed": 250687620,
+        "installed": 250689192
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 12,
+        "counts": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 8,
+          "Low": 3,
+          "Negligible": 1,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 0,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2025-15367",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15367"
+          },
+          {
+            "id": "CVE-2026-107784",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107784"
+          },
+          {
+            "id": "CVE-2026-115559",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115559"
+          },
+          {
+            "id": "CVE-2026-115791",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115791"
+          },
+          {
+            "id": "CVE-2026-116566",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116566"
+          },
+          {
+            "id": "CVE-2026-121758",
+            "severity": "Medium",
+            "package": "glibc-2.44",
+            "version": "2.44-r31",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r31",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121758"
+          },
+          {
+            "id": "CVE-2026-124024",
+            "severity": "Medium",
+            "package": "glibc-2.44",
+            "version": "2.44-r31",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r31",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024"
+          },
+          {
+            "id": "CVE-2026-124249",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124249"
+          },
+          {
+            "id": "CVE-2026-103995",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103995"
+          },
+          {
+            "id": "CVE-2026-126765",
+            "severity": "Low",
+            "package": "glibc-2.44",
+            "version": "2.44-r31",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r31",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126765"
+          },
+          {
+            "id": "CVE-2026-16052",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16052"
+          },
+          {
+            "id": "CVE-2026-19552",
+            "severity": "Negligible",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19552"
+          }
+        ]
+      }
+    },
+    "aarch64": {
+      "digest": "sha256:5448393389f1290e2f902ef1e6d1512e7412854a7962dbb1a173a4ff8975d346",
+      "sbom": {
+        "packages": 80,
+        "spdx_packages": 384
+      },
+      "size": {
+        "compressed": 235107419,
+        "installed": 719424278
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 12,
+        "counts": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 8,
+          "Low": 3,
+          "Negligible": 1,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 0,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2025-15367",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15367"
+          },
+          {
+            "id": "CVE-2026-107784",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107784"
+          },
+          {
+            "id": "CVE-2026-115559",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115559"
+          },
+          {
+            "id": "CVE-2026-115791",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115791"
+          },
+          {
+            "id": "CVE-2026-116566",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116566"
+          },
+          {
+            "id": "CVE-2026-121758",
+            "severity": "Medium",
+            "package": "glibc-2.44",
+            "version": "2.44-r31",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r31",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121758"
+          },
+          {
+            "id": "CVE-2026-124024",
+            "severity": "Medium",
+            "package": "glibc-2.44",
+            "version": "2.44-r31",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r31",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024"
+          },
+          {
+            "id": "CVE-2026-124249",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124249"
+          },
+          {
+            "id": "CVE-2026-103995",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103995"
+          },
+          {
+            "id": "CVE-2026-126765",
+            "severity": "Low",
+            "package": "glibc-2.44",
+            "version": "2.44-r31",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r31",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126765"
+          },
+          {
+            "id": "CVE-2026-16052",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16052"
+          },
+          {
+            "id": "CVE-2026-19552",
+            "severity": "Negligible",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261130-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261130-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19552"
+          }
+        ]
+      }
+    }
+  }
+}
