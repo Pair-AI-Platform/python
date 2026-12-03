@@ -1,8 +1,8 @@
 {
   "family": "3.10",
-  "release": "3.10.22-20261203.369",
+  "release": "3.10.22-20261203.370",
   "python": "3.10.22",
-  "digest": "sha256:b7c0351ba73be8aa7f9838ca076105e43536eb55028e6e92aaf8f95a3e22f584",
+  "digest": "sha256:ef1523268b5392ba32a0bad16d0e3a4e985d0695fbfeb34215fb94deb620447f",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,16 +53,16 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 58137939,
-      "installed": 58139486
+      "compressed": 58071465,
+      "installed": 58073012
     },
     "aarch64": {
-      "compressed": 55063698,
-      "installed": 146223656
+      "compressed": 55093323,
+      "installed": 146240952
     }
   },
   "key_packages": [
-    "ca-certificates-bundle 20261020-r1",
+    "ca-certificates-bundle 20261118-r0",
     "glibc-2.44 2.44-r31",
     "libffi 3.8.2-r0",
     "libstdc++ 16.2.0-r5",
