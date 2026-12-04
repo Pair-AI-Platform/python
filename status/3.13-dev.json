@@ -1,8 +1,8 @@
 {
   "family": "3.13-dev",
-  "release": "3.13.18-dev-20261203.376",
+  "release": "3.13.18-dev-20261204.378",
   "python": "3.13.18",
-  "digest": "sha256:cf06fa4fa3aa66b65ab8645d9f21680f5015bc29301a35b4ee1e6be999f594b4",
+  "digest": "sha256:338ea1c6e2e2a285900d665d2eb3adf47d3811e4c4845fd737619b5dd0b5e21d",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 250776547,
-      "installed": 250778119
+      "compressed": 250776475,
+      "installed": 250778047
     },
     "aarch64": {
-      "compressed": 235038399,
+      "compressed": 235038387,
       "installed": 719519522
     }
   },
@@ -65,7 +65,7 @@
     "binutils 2.47-r4",
     "ca-certificates-bundle 20261118-r0",
     "gcc 16.2.0-r5",
-    "git 2.56.1-r3",
+    "git 2.56.1-r4",
     "glibc-2.44 2.44-r31",
     "glibc-2.44-dev 2.44-r31",
     "glibc-2.44-iconv-common 2.44-r31",
