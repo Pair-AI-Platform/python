@@ -1,8 +1,8 @@
 {
   "family": "3.11-dev",
-  "release": "3.11.18-dev-20261204.387",
+  "release": "3.11.18-dev-20261204.388",
   "python": "3.11.18",
-  "digest": "sha256:d27975afcf89e941ac5726fbd19eb10fa748b713d6cb99d867643532c6c17f33",
+  "digest": "sha256:5d56a533f4d273d91cb1d86df8ff494a6f01555b516b617758c8548221d1ab7a",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 321730358,
-      "installed": 321731956
+      "compressed": 321765725,
+      "installed": 321767323
     },
     "aarch64": {
-      "compressed": 304167503,
-      "installed": 877400333
+      "compressed": 304108076,
+      "installed": 877413213
     }
   },
   "key_packages": [
@@ -69,8 +69,8 @@
     "glibc-2.44 2.44-r31",
     "glibc-2.44-dev 2.44-r31",
     "glibc-2.44-iconv-common 2.44-r31",
-    "libffi 3.8.2-r0",
-    "libffi-dev 3.8.2-r0",
+    "libffi 3.8.3-r0",
+    "libffi-dev 3.8.3-r0",
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "make 4.4.1-r16",
