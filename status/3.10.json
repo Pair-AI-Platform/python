@@ -1,8 +1,8 @@
 {
   "family": "3.10",
-  "release": "3.10.22-20261204.392",
+  "release": "3.10.22-20261205.393",
   "python": "3.10.22",
-  "digest": "sha256:5e0d55765b1364ceda7d79e4fb10c80cf47b8df84571bb6d3f6640cb36048473",
+  "digest": "sha256:7bc0645799669aca1bd8b874703e6ddf51ec43f44714af3a875faad013f1e4f0",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,17 +53,17 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 58098684,
-      "installed": 58100231
+      "compressed": 58115814,
+      "installed": 58117361
     },
     "aarch64": {
-      "compressed": 55120611,
-      "installed": 146272457
+      "compressed": 55153943,
+      "installed": 146191745
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r31",
+    "glibc-2.44 2.44-r32",
     "libffi 3.8.3-r0",
     "libstdc++ 16.2.0-r5",
     "openssl-3.6-libcrypto 3.6.5-r7",
