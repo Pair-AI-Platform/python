@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261208.442",
+  "release": "3.10.22-dev-20261208.443",
   "python": "3.10.22",
-  "digest": "sha256:1c9969aca2a701aafbce4e269411cf76d87db398c992eeeccf78b93a3e1a9f3f",
+  "digest": "sha256:85de014f9481bfb248409c61962d7639ee8dbedc3d4fe9dc97761cac328e6708",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 307216857,
-      "installed": 307218455
+      "compressed": 307115013,
+      "installed": 307116611
     },
     "aarch64": {
-      "compressed": 289697669,
-      "installed": 838532651
+      "compressed": 289633692,
+      "installed": 838457323
     }
   },
   "key_packages": [
@@ -82,7 +82,7 @@
     "py3-pip-wheel 26.3-r0",
     "python-3.10-upstream 3.10.22-r0",
     "python-3.10-upstream-dev 3.10.22-r0",
-    "python-3.13-base 3.13.18_git20261130-r0",
+    "python-3.13-base 3.13.18_git20261208-r0",
     "sqlite-libs 3.55.0-r0"
   ]
 }

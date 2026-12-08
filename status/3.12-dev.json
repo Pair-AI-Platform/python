@@ -1,8 +1,8 @@
 {
   "family": "3.12-dev",
-  "release": "3.12.16-dev-20261208.433",
+  "release": "3.12.16-dev-20261208.443",
   "python": "3.12.16",
-  "digest": "sha256:e4888e3ad91d7de14af59292e475a1b108af7fafe218bdb00668c1c5f90b3f99",
+  "digest": "sha256:b3e469eac974a654b8142797294f6e67fc7e14dae06cfba28cb5b8f196e540ff",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 262874411,
-      "installed": 262875972
+      "compressed": 262987457,
+      "installed": 262989018
     },
     "aarch64": {
-      "compressed": 247009310,
-      "installed": 757237794
+      "compressed": 246981839,
+      "installed": 757237738
     }
   },
   "key_packages": [
@@ -82,7 +82,7 @@
     "python-3.12-base 3.12.16_git20261116-r0",
     "python-3.12-base-dev 3.12.16_git20261116-r0",
     "python-3.12-dev 3.12.16_git20261116-r0",
-    "python-3.13-base 3.13.18_git20261130-r0",
+    "python-3.13-base 3.13.18_git20261208-r0",
     "sqlite-libs 3.55.0-r0"
   ]
 }
