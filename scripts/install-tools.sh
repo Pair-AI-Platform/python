@@ -10,7 +10,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-releases depName=chainguard-dev/apko
-APKO_VERSION=1.5.10
+APKO_VERSION=1.5.12
 # renovate: datasource=github-releases depName=chainguard-dev/melange
 MELANGE_VERSION=0.66.2
 
