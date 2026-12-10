@@ -1,8 +1,8 @@
 {
   "family": "3.12-dev",
-  "release": "3.12.16-dev-20261210.468",
+  "release": "3.12.16-dev-20261210.473",
   "python": "3.12.16",
-  "digest": "sha256:52f541322096c1aa4ec145e326ca971e48b44e2a66e67bb0b795f19a69de5ec0",
+  "digest": "sha256:6595387ce748ce40b9befe10a3ca6dbb0d866f502b25c2a5246a8858448576d4",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 262931738,
-      "installed": 262933299
+      "compressed": 262947959,
+      "installed": 262949520
     },
     "aarch64": {
-      "compressed": 247063292,
-      "installed": 757250648
+      "compressed": 247072231,
+      "installed": 757251899
     }
   },
   "key_packages": [
@@ -77,7 +77,7 @@
     "openssl-4.0-dev 4.0.4-r1",
     "openssl-4.0-libcrypto 4.0.4-r1",
     "openssl-4.0-libssl 4.0.4-r1",
-    "py3-pip-wheel 26.3-r0",
+    "py3-pip-wheel 26.3.1-r0",
     "python-3.12 3.12.16_git20261209-r0",
     "python-3.12-base 3.12.16_git20261209-r0",
     "python-3.12-base-dev 3.12.16_git20261209-r0",
