@@ -1,8 +1,8 @@
 {
   "family": "3.11-dev",
-  "release": "3.11.18-dev-20261211.485",
+  "release": "3.11.18-dev-20261211.490",
   "python": "3.11.18",
-  "digest": "sha256:724cb8c99438edf8b495c385584e193428076ee3391e41923344501193c76e94",
+  "digest": "sha256:379e32aa6462d194fedea1af8f29838540241cd374802de04bdd0f870485da7c",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 321868758,
-      "installed": 321870356
+      "compressed": 321791802,
+      "installed": 321793400
     },
     "aarch64": {
-      "compressed": 304213404,
-      "installed": 877475724
+      "compressed": 304291569,
+      "installed": 877470692
     }
   },
   "key_packages": [
@@ -74,11 +74,11 @@
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "make 4.4.1-r16",
-    "openssl-3.6-libcrypto 3.6.5-r7",
-    "openssl-3.6-libssl 3.6.5-r7",
-    "openssl-4.0-dev 4.0.4-r2",
-    "openssl-4.0-libcrypto 4.0.4-r2",
-    "openssl-4.0-libssl 4.0.4-r2",
+    "openssl-3.6-libcrypto 3.6.5-r8",
+    "openssl-3.6-libssl 3.6.5-r8",
+    "openssl-4.0-dev 4.0.4-r4",
+    "openssl-4.0-libcrypto 4.0.4-r4",
+    "openssl-4.0-libssl 4.0.4-r4",
     "py3-pip-wheel 26.3.1-r0",
     "python-3.11-upstream 3.11.18-r0",
     "python-3.11-upstream-dev 3.11.18-r0",
