@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261211.494",
+  "release": "3.10.22-dev-20261211.496",
   "python": "3.10.22",
-  "digest": "sha256:3a1c9a54e5633144f3044a6cf2a17de0b7e8381e95cf9ac287f960ae11581dd0",
+  "digest": "sha256:3dde109f13b825aae5436a4135be86747c63ade66ec38538661ab74f487c4789",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 307094679,
-      "installed": 307096277
+      "compressed": 307222957,
+      "installed": 307224555
     },
     "aarch64": {
-      "compressed": 289663903,
-      "installed": 838521273
+      "compressed": 289604318,
+      "installed": 838546833
     }
   },
   "key_packages": [
@@ -66,9 +66,9 @@
     "ca-certificates-bundle 20261118-r0",
     "gcc 16.2.0-r5",
     "git 2.56.1-r4",
-    "glibc-2.44 2.44-r32",
-    "glibc-2.44-dev 2.44-r32",
-    "glibc-2.44-iconv-common 2.44-r32",
+    "glibc-2.44 2.44-r33",
+    "glibc-2.44-dev 2.44-r33",
+    "glibc-2.44-iconv-common 2.44-r33",
     "libffi 3.8.3-r0",
     "libffi-dev 3.8.3-r0",
     "libstdc++ 16.2.0-r5",
