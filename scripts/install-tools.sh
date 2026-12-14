@@ -12,7 +12,7 @@ set -euo pipefail
 # renovate: datasource=github-releases depName=chainguard-dev/apko
 APKO_VERSION=1.5.15
 # renovate: datasource=github-releases depName=chainguard-dev/melange
-MELANGE_VERSION=0.66.2
+MELANGE_VERSION=0.66.3
 
 bin="$1"; shift
 mkdir -p "$bin"
