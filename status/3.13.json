@@ -1,8 +1,8 @@
 {
   "family": "3.13",
-  "release": "3.13.18-20261214.534",
+  "release": "3.13.18-20261215.541",
   "python": "3.13.18",
-  "digest": "sha256:25d61a33b221c70a5176ad8273da21f79721826751833492c593e674eab147f7",
+  "digest": "sha256:f46d9aa980448e4be05136788e4cb2ca87695e4e8efdcbdb1055090b2d242569",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 33578295,
-      "installed": 33579812
+      "compressed": 33565141,
+      "installed": 33566658
     },
     "aarch64": {
-      "compressed": 31893326,
-      "installed": 87644390
+      "compressed": 31897230,
+      "installed": 87650922
     }
   },
   "key_packages": [
@@ -69,8 +69,8 @@
     "openssl-4.0-libcrypto 4.0.4-r4",
     "openssl-4.0-libssl 4.0.4-r4",
     "py3-pip-wheel 26.3.1-r0",
-    "python-3.13 3.13.18_git20261208-r0",
-    "python-3.13-base 3.13.18_git20261208-r0",
+    "python-3.13 3.13.18_git20261215-r0",
+    "python-3.13-base 3.13.18_git20261215-r0",
     "sqlite-libs 3.55.0-r0"
   ]
 }
