@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261216.556",
+  "release": "3.10.22-dev-20261216.557",
   "python": "3.10.22",
-  "digest": "sha256:8dba4630e4fca58099ef95d752a105a32fe6508d5edc07e0cbc3abc5d2315774",
+  "digest": "sha256:b15937b49042d8292773bb5f7882256977482351859c36132505bed3e2558847",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 307171805,
-      "installed": 307173403
+      "compressed": 307173973,
+      "installed": 307175571
     },
     "aarch64": {
-      "compressed": 289805090,
-      "installed": 838544359
+      "compressed": 289688167,
+      "installed": 838564991
     }
   },
   "key_packages": [
