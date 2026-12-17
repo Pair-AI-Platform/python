@@ -5,15 +5,22 @@ table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.5rem 0}
 th,td{border:1px solid #d0d7de;padding:.35rem .6rem;text-align:left;vertical-align:top}
 th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-weight:600}
 .Medium{color:#9a6700;font-weight:600}.muted{color:#656d76}
-</style></head><body><h1>ghcr.io/pair-ai-platform/python:3.10.22-dev-20261217.574</h1>
-<p>Python 3.10.22 (dev). Tags: <code>3.10.22-dev-20261217.574</code>, <code>3.10-dev</code>, <code>3.10.22-dev</code>. Index digest <code>sha256:7a330114b3c0a5427e59f20b4bac93f1ce109f161e2f9ecd4e5205b8b95adf54</code>.</p>
+</style></head><body><h1>ghcr.io/pair-ai-platform/python:3.10.22-dev-20261217.575</h1>
+<p>Python 3.10.22 (dev). Tags: <code>3.10.22-dev-20261217.575</code>, <code>3.10-dev</code>, <code>3.10.22-dev</code>. Index digest <code>sha256:7fe4a163875d9d0aca38699d66dc7e5ed5bcac34bd01858f3f07bff38759afd9</code>.</p>
 <p><a href="#vulnerabilities">Vulnerabilities</a> · <a href="#sbom">SBOM</a> · <a href="#stig">Hardening profile</a></p>
 <h2 id="vulnerabilities">Vulnerabilities</h2>
-<p>None found.
+<p>High: 3 · Low: 1
  <span class="muted">(Grype)</span></p>
+<table><tr><th>ID</th><th>Severity</th><th>Package</th><th>Installed</th><th>Comes from</th><th>Fixed upstream in</th><th>Architectures</th></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136270">CVE-2026-136270</a></td><td class="High">High</td><td><code>glibc-2.44</code></td><td>2.44-r35</td><td><code>glibc-2.44 2.44-r35</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146837">CVE-2026-146837</a></td><td class="High">High</td><td><code>glibc-2.44</code></td><td>2.44-r35</td><td><code>glibc-2.44 2.44-r35</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146838">CVE-2026-146838</a></td><td class="High">High</td><td><code>glibc-2.44</code></td><td>2.44-r35</td><td><code>glibc-2.44 2.44-r35</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145112">CVE-2026-145112</a></td><td class="Low">Low</td><td><code>glibc-2.44</code></td><td>2.44-r35</td><td><code>glibc-2.44 2.44-r35</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+</table>
+<p class="muted">Comes from is the Wolfi package that brings the affected code into the image; a library bundled inside the toolchain, for example, comes from that package. Fixed upstream in is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.</p>
 <h2 id="sbom">SBOM</h2><p>One SPDX SBOM per architecture, also attached to the image as a signed attestation.</p>
 <h3 id="sbom-x86_64">x86_64: 86 packages</h3>
-<p><a href="../sbom/3.10-dev/sbom-x86_64.spdx.json">Download sbom-x86_64.spdx.json</a> · 292.9 MB compressed, 292.9 MB installed</p>
+<p><a href="../sbom/3.10-dev/sbom-x86_64.spdx.json">Download sbom-x86_64.spdx.json</a> · 292.8 MB compressed, 292.8 MB installed</p>
 <table><tr><th>Package</th><th>Version</th><th>License</th></tr>
 <tr><td><code>PQC-MLDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
 <tr><td><code>PQC-MLKEM</code></td><td>1-r0</td><td>NIST-PD</td></tr>
