@@ -1,8 +1,8 @@
 {
   "family": "3.12-dev",
-  "release": "3.12.16-dev-20261219.614",
+  "release": "3.12.16-dev-20261220.623",
   "python": "3.12.16",
-  "digest": "sha256:1f83b2cad0dbdf45fe0bb2dace6f9facf20bc758b544cbc1345b2ba0b3d88d58",
+  "digest": "sha256:ce3c835afc38021a959012a51ef4e77890c67493ffa298e2fbc55e22650ea9b1",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 86,
-      "spdx_packages": 385
+      "spdx_packages": 381
     },
     "aarch64": {
       "packages": 86,
-      "spdx_packages": 385
+      "spdx_packages": 381
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 263013770,
-      "installed": 263015331
+      "compressed": 263013791,
+      "installed": 263015352
     },
     "aarch64": {
-      "compressed": 247146170,
-      "installed": 757289611
+      "compressed": 247150652,
+      "installed": 757286626
     }
   },
   "key_packages": [
