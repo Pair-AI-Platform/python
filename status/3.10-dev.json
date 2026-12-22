@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261222.655",
+  "release": "3.10.22-dev-20261222.656",
   "python": "3.10.22",
-  "digest": "sha256:5afb3048c898c63045b7460c27ffdc8759a8fa57dd6e37b80a8284064e8262e6",
+  "digest": "sha256:763dc4e1207a29a53057d1317f493a4507d239dffa8ef4aaf64424e744c4c37a",
   "stig": {
     "x86_64": {
       "counts": {
@@ -27,7 +27,7 @@
     "x86_64": {
       "Critical": 0,
       "High": 1,
-      "Medium": 0,
+      "Medium": 1,
       "Low": 1,
       "Negligible": 0,
       "Unknown": 0
@@ -35,7 +35,7 @@
     "aarch64": {
       "Critical": 0,
       "High": 1,
-      "Medium": 0,
+      "Medium": 1,
       "Low": 1,
       "Negligible": 0,
       "Unknown": 0
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 307239798,
-      "installed": 307241396
+      "compressed": 307282297,
+      "installed": 307283895
     },
     "aarch64": {
-      "compressed": 289824591,
-      "installed": 838914753
+      "compressed": 289824977,
+      "installed": 838962929
     }
   },
   "key_packages": [
