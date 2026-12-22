@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261222.661",
+  "release": "3.10.22-dev-20261222.662",
   "python": "3.10.22",
-  "digest": "sha256:94dee4284cd438060815fe92ba61b69eaca9b25997c2a80089dc31240398a665",
+  "digest": "sha256:8349bdbcfc1beb30a6f2f317f548c768cea6730bb310a01e0c0b9977cc6ae084",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 307275806,
-      "installed": 307277404
+      "compressed": 307343055,
+      "installed": 307344653
     },
     "aarch64": {
-      "compressed": 289764464,
-      "installed": 838934665
+      "compressed": 289787654,
+      "installed": 838955054
     }
   },
   "key_packages": [
@@ -76,9 +76,9 @@
     "make 4.4.1-r16",
     "openssl-3.6-libcrypto 3.6.5-r10",
     "openssl-3.6-libssl 3.6.5-r10",
-    "openssl-4.0-dev 4.0.4-r6",
-    "openssl-4.0-libcrypto 4.0.4-r6",
-    "openssl-4.0-libssl 4.0.4-r6",
+    "openssl-4.0-dev 4.0.5_git20261222-r0",
+    "openssl-4.0-libcrypto 4.0.5_git20261222-r0",
+    "openssl-4.0-libssl 4.0.5_git20261222-r0",
     "py3-pip-wheel 26.3.1-r0",
     "python-3.10-upstream 3.10.22-r0",
     "python-3.10-upstream-dev 3.10.22-r0",
