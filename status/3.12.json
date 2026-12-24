@@ -26,16 +26,16 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 0,
-      "Medium": 6,
+      "High": 2,
+      "Medium": 8,
       "Low": 2,
       "Negligible": 1,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 0,
-      "Medium": 6,
+      "High": 2,
+      "Medium": 8,
       "Low": 2,
       "Negligible": 1,
       "Unknown": 0
