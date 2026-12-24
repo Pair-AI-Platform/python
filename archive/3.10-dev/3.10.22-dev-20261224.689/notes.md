@@ -1,0 +1,55 @@
+## `ghcr.io/pair-ai-platform/python:3.10.22-dev-20261224.689`
+
+Python 3.10.22 (dev). Index digest `sha256:ed1d433408a78bdbf838ddc3df5e37288296406d971666ee3b06dd1a49a35e02`.
+Tags: `3.10.22-dev-20261224.689`, `3.10-dev`, `3.10.22-dev`.
+
+### What changed
+
+No package changed; the image metadata did.
+
+### SBOM and size
+
+| Architecture | Packages (SBOM) | Compressed | Installed |
+| :--- | :--- | :--- | :--- |
+| x86_64 | 86 | 293.1 MB | 293.1 MB |
+| aarch64 | 86 | 276.4 MB | 800.2 MB |
+
+Main components: `binutils 2.47-r4`, `ca-certificates-bundle 20261118-r0`, `gcc 16.2.0-r5`, `git 2.98.0-r0`, `glibc-2.44 2.44-r39`, `glibc-2.44-dev 2.44-r39`, `glibc-2.44-iconv-common 2.44-r39`, `libffi 3.8.3-r0`, `libffi-dev 3.8.3-r0`, `libstdc++ 16.2.0-r5`, `libstdc++-dev 16.2.0-r5`, `make 4.4.1-r16`, `openssl-3.6-libcrypto 3.6.5-r10`, `openssl-3.6-libssl 3.6.5-r10`, `openssl-4.0-dev 4.0.5_git20261222-r0`, `openssl-4.0-libcrypto 4.0.5_git20261222-r0`, `openssl-4.0-libssl 4.0.5_git20261222-r0`, `py3-pip-wheel 26.3.1-r0`, `python-3.10-upstream 3.10.22-r0`, `python-3.10-upstream-dev 3.10.22-r0`, `python-3.13-base 3.13.18_git20261215-r0`, `sqlite-libs 3.55.0-r0`.
+The SPDX SBOMs are attached to this release and to each image as signed attestations.
+
+### Scans
+
+| Architecture | Hardening profile, DISA GPOS SRG (applicable rules passed) | Not applicable | Vulnerabilities (C / H / M / L) |
+| :--- | :--- | :--- | :--- |
+| x86_64 | 85 / 91 (93.4%) | 107 | 0 / 2 / 3 / 0 |
+| aarch64 | 85 / 91 (93.4%) | 107 | 0 / 2 / 3 / 0 |
+
+### Vulnerabilities
+
+| ID | Severity | Package | Installed | Comes from | Fixed upstream in | Architectures |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [CVE-2026-154739](https://nvd.nist.gov/vuln/detail/CVE-2026-154739) | High | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154740](https://nvd.nist.gov/vuln/detail/CVE-2026-154740) | High | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-152923](https://nvd.nist.gov/vuln/detail/CVE-2026-152923) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154741](https://nvd.nist.gov/vuln/detail/CVE-2026-154741) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154742](https://nvd.nist.gov/vuln/detail/CVE-2026-154742) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+
+*Comes from* is the Wolfi package that brings the affected code into the image; a library bundled inside the toolchain, for example, comes from that package. *Fixed upstream in* is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.
+
+Hardening-profile rules not passed (x86_64):
+
+- `SV-203649r971535_rule`: The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.
+- `SV-203739r987791_rule`: The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.
+- `SV-203750r958912_rule`: The operating system must maintain the confidentiality and integrity of information during preparation for transmission.
+- `SV-203751r958914_rule`: The operating system must maintain the confidentiality and integrity of information during reception.
+- `SV-203776r959006_rule`: The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.
+- `SV-263659r982563_rule`: The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.
+
+### Verify
+
+```sh
+cosign verify ghcr.io/pair-ai-platform/python:3.10.22-dev-20261224.689 \
+  --certificate-identity-regexp '^https://github.com/Pair-AI-Platform/python/.github/workflows/build.yml@' \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com
+gh attestation verify oci://ghcr.io/pair-ai-platform/python:3.10.22-dev-20261224.689 --repo Pair-AI-Platform/python
+```
