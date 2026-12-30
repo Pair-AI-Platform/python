@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261230.763",
+  "release": "3.10.22-dev-20261230.764",
   "python": "3.10.22",
-  "digest": "sha256:9111f1b472f89fa0c2e6ae529f6d5c00e6e7e5fb9698cf5c269a8c597be74df6",
+  "digest": "sha256:71d9d46319a0e7f273629ac3e541a79c29cc27c7017ce70213bfcef1f5ec0c5f",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,16 +26,16 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 2,
-      "Medium": 3,
+      "High": 3,
+      "Medium": 4,
       "Low": 0,
       "Negligible": 0,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 2,
-      "Medium": 3,
+      "High": 3,
+      "Medium": 4,
       "Low": 0,
       "Negligible": 0,
       "Unknown": 0
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 86,
-      "spdx_packages": 362
+      "spdx_packages": 358
     },
     "aarch64": {
       "packages": 86,
-      "spdx_packages": 362
+      "spdx_packages": 358
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 307318642,
-      "installed": 307320240
+      "compressed": 307292157,
+      "installed": 307293755
     },
     "aarch64": {
-      "compressed": 289826376,
-      "installed": 838923328
+      "compressed": 289858916,
+      "installed": 839050721
     }
   },
   "key_packages": [
