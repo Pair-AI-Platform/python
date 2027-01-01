@@ -1,8 +1,8 @@
 {
   "family": "3.12",
-  "release": "3.12.16-20270101.791",
+  "release": "3.12.16-20270101.802",
   "python": "3.12.16",
-  "digest": "sha256:35fce0970f4f5b7b7ea125b2d225001155cabacdf20702498aefecf2e0c0f017",
+  "digest": "sha256:3b0aef34feb3d16061b88209c5999581043ca94b2ca59521e8cb5b4f9e8d924e",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 42,
-      "spdx_packages": 199
+      "spdx_packages": 195
     },
     "aarch64": {
       "packages": 42,
-      "spdx_packages": 199
+      "spdx_packages": 195
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 45884474,
-      "installed": 45885984
+      "compressed": 45861426,
+      "installed": 45862936
     },
     "aarch64": {
-      "compressed": 43948354,
-      "installed": 125860960
+      "compressed": 43945120,
+      "installed": 125857696
     }
   },
   "key_packages": [
@@ -69,8 +69,8 @@
     "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
     "openssl-4.0-libssl 4.0.5_git20261229-r0",
     "py3-pip-wheel 26.3.1-r0",
-    "python-3.12 3.12.16_git20261216-r0",
-    "python-3.12-base 3.12.16_git20261216-r0",
+    "python-3.12 3.12.16_git20270101-r0",
+    "python-3.12-base 3.12.16_git20270101-r0",
     "python-3.13-base 3.13.18_git20261228-r0",
     "sqlite-libs 3.55.0-r0"
   ]
