@@ -1,8 +1,8 @@
 {
   "family": "3.10-dev",
-  "release": "3.10.22-dev-20261231.790",
+  "release": "3.10.22-dev-20270101.791",
   "python": "3.10.22",
-  "digest": "sha256:0bab6d2e5abc313e66846b86cf047bdd6dab16d7d2700cc158ed5364009aa4cb",
+  "digest": "sha256:94cbf3337cf93b5d2c4c5f76ab17a7eaf7a9bf69d43548195b51e7c5ea6df689",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,35 +44,35 @@
   "sbom": {
     "x86_64": {
       "packages": 86,
-      "spdx_packages": 358
+      "spdx_packages": 344
     },
     "aarch64": {
       "packages": 86,
-      "spdx_packages": 358
+      "spdx_packages": 344
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 307310416,
-      "installed": 307312014
+      "compressed": 307339892,
+      "installed": 307341490
     },
     "aarch64": {
-      "compressed": 289761029,
-      "installed": 838947212
+      "compressed": 289723940,
+      "installed": 839063473
     }
   },
   "key_packages": [
     "binutils 2.47-r4",
     "ca-certificates-bundle 20261118-r0",
-    "gcc 16.2.0-r5",
+    "gcc 16.2.0-r6",
     "git 2.98.0-r1",
     "glibc-2.44 2.44-r43",
     "glibc-2.44-dev 2.44-r43",
     "glibc-2.44-iconv-common 2.44-r43",
     "libffi 3.8.3-r0",
     "libffi-dev 3.8.3-r0",
-    "libstdc++ 16.2.0-r5",
-    "libstdc++-dev 16.2.0-r5",
+    "libstdc++ 16.2.0-r6",
+    "libstdc++-dev 16.2.0-r6",
     "make 4.4.1-r16",
     "openssl-3.6-libcrypto 3.6.5-r10",
     "openssl-3.6-libssl 3.6.5-r10",

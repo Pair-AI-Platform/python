@@ -1,8 +1,8 @@
 {
   "family": "3.11",
-  "release": "3.11.18-20261231.790",
+  "release": "3.11.18-20270101.791",
   "python": "3.11.18",
-  "digest": "sha256:683d2c1dad320afdc679f348641537e9747523ada4309b10aa4586f45d390b6f",
+  "digest": "sha256:8e11a5a0d6ff91d5d0684647976c755dc4a99c738ad33fa7bc5e870249830d7e",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,28 +44,28 @@
   "sbom": {
     "x86_64": {
       "packages": 43,
-      "spdx_packages": 201
+      "spdx_packages": 197
     },
     "aarch64": {
       "packages": 43,
-      "spdx_packages": 201
+      "spdx_packages": 197
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 61772124,
-      "installed": 61773671
+      "compressed": 61790550,
+      "installed": 61792097
     },
     "aarch64": {
-      "compressed": 58461469,
-      "installed": 156052308
+      "compressed": 58477506,
+      "installed": 156039769
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
     "glibc-2.44 2.44-r43",
     "libffi 3.8.3-r0",
-    "libstdc++ 16.2.0-r5",
+    "libstdc++ 16.2.0-r6",
     "openssl-3.6-libcrypto 3.6.5-r10",
     "openssl-3.6-libssl 3.6.5-r10",
     "openssl-4.0-libcrypto 4.0.5_git20261229-r0",

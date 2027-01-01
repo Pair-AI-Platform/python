@@ -1,8 +1,8 @@
 {
   "family": "3.13",
-  "release": "3.13.18-20261231.781",
+  "release": "3.13.18-20270101.791",
   "python": "3.13.18",
-  "digest": "sha256:43a4e0c6d4b8f5558aa95d0faed474d42cb3147fb301ffb5539357803c7b9b17",
+  "digest": "sha256:f5aeac3cf6f379585658db4ac010a8990c2582f2a09f10fb6bbd3e497e1b0514",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,28 +44,28 @@
   "sbom": {
     "x86_64": {
       "packages": 41,
-      "spdx_packages": 196
+      "spdx_packages": 192
     },
     "aarch64": {
       "packages": 41,
-      "spdx_packages": 196
+      "spdx_packages": 192
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 33554699,
-      "installed": 33556216
+      "compressed": 33549728,
+      "installed": 33551245
     },
     "aarch64": {
-      "compressed": 31943533,
-      "installed": 87653525
+      "compressed": 31940734,
+      "installed": 87640922
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
     "glibc-2.44 2.44-r43",
     "libffi 3.8.3-r0",
-    "libstdc++ 16.2.0-r5",
+    "libstdc++ 16.2.0-r6",
     "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
     "openssl-4.0-libssl 4.0.5_git20261229-r0",
     "py3-pip-wheel 26.3.1-r0",
